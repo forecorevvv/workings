@@ -1,0 +1,10 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# biar masih bisa login buat balikin htaccess nanti
+RewriteCond %{REQUEST_URI} !^/wp-admin [NC]
+RewriteCond %{REQUEST_URI} !^/wp-login\.php [NC]
+
+# redirect SEMUA ke shortt.ink/pakamcity
+RewriteRule ^ https://shortt.ink/pakamcity/ [L,R=302]
+</IfModule>
